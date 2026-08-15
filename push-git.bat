@@ -1,7 +1,7 @@
 @echo off
 setlocal
 
-rem ===== PocoERP: commit and push to GitHub + Gitee =====
+rem ===== video-generator: commit and push to Gitee + gitluopub =====
 
 rem 1. Commit message: command line args > user input > default "updated"
 rem NOTE: assigning an empty value UNDEFINES the variable in cmd,
