@@ -1,0 +1,47 @@
+{
+  "global": {
+    "aspect_ratio": "16:9",
+    "clip_duration": 4,
+    "image_size": "1920x1088",
+    "image_quality": "high",
+    "target_resolution": "1920x1080",
+    "target_fps": 25,
+    "in_point": 0.8,
+    "output_dir": "C:/Users/LENOVO/Documents/Codex/2026-08-15/16-9-gpt-image2-ai-onmi-2/outputs",
+    "work_dir": "C:/Users/LENOVO/Documents/Codex/2026-08-15/16-9-gpt-image2-ai-onmi-2/work"
+  },
+  "jobs": [
+    {
+      "id": "corduroy-bag",
+      "title": "秋冬灯芯绒女包",
+      "storyboard_html": "C:/Users/LENOVO/Downloads/秋冬灯芯绒女包_Amazon20秒_GPT-Image2_电影级分镜画板.html",
+      "output_filename": "秋冬灯芯绒女包-亚马逊宣传视频-16x9-20s.mp4",
+      "openmontage_project": "corduroy-bag-amazon-20s",
+      "product_desc": "灰色细灯芯绒女包，柔软自然塌陷轮廓，宽肩带、褶皱包口、侧袋、黑色拉链五金、米色内里",
+      "timeline": [2.0, 2.2, 2.3, 2.2, 2.2, 3.0, 3.0, 3.1]
+    },
+    {
+      "id": "my-new-product",
+      "title": "我的新款包包",
+      "storyboard_html": "D:/boards/我的新款包包_Amazon20秒_电影级分镜画板.html",
+      "output_filename": "我的新款包包-亚马逊宣传视频-16x9-20s.mp4",
+      "product_desc": "（必填）用一句话锁定产品外观：颜色、材质、结构、五金。脚本会自动把这句话拼进每个镜头的提示词。",
+      "music": {
+        "prompt": "Warm cozy autumn lifestyle commercial background music, soft piano and strings, elegant premium fashion film score, no vocals, instrumental only"
+      }
+    },
+    {
+      "id": "openmontage-music-demo",
+      "title": "使用OpenMontage生成音乐的产品",
+      "storyboard_html": "D:/boards/用OpenMontage配乐的产品_分镜画板.html",
+      "output_filename": "用OpenMontage配乐的产品-亚马逊宣传视频-16x9-20s.mp4",
+      "product_desc": "（必填）一句话锁定产品外观。",
+      "music": {
+        "provider": "openmontage",
+        "tool": "suno_music",
+        "model": "V4_5",
+        "prompt": "Warm cozy autumn commercial background music, soft piano and strings, elegant premium fashion film score, instrumental, no vocals"
+      }
+    }
+  ]
+}

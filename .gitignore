@@ -1,0 +1,29 @@
+# ---------- 密钥 ----------
+.env
+*.key
+
+# ---------- Python ----------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 第三方组件（整体克隆，约 200MB，另行获取） ----------
+OpenMontage/
+
+# ---------- 运行产物 ----------
+work/
+outputs/
+
+# ---------- 本地测试素材 ----------
+test_board.html
+test_board.png
+
+# ---------- 系统/编辑器 ----------
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
